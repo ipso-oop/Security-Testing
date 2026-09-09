@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "crypto": "^1.0.1",
+    "fs": "^0.0.1-security",
+    "net": "^1.0.2",
+    "node-ssh": "^13.2.0",
+    "ssh2": "^1.16.0",
+    "util": "^0.12.5"
+  }
+}
